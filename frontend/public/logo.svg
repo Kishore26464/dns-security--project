@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="shieldGrad" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="55%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+    <linearGradient id="innerGrad" x1="16" y1="14" x2="48" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#182235" />
+    </linearGradient>
+  </defs>
+  <path
+    d="M32 4L10 13.5V30.5C10 44.8 19.4 56.8 32 60C44.6 56.8 54 44.8 54 30.5V13.5L32 4Z"
+    fill="url(#shieldGrad)"
+  />
+  <path
+    d="M32 9L14.5 16.5V30.5C14.5 42.1 22 51.8 32 54.8C42 51.8 49.5 42.1 49.5 30.5V16.5L32 9Z"
+    fill="url(#innerGrad)"
+  />
+  <circle cx="32" cy="24" r="3.5" fill="#06B6D4" />
+  <circle cx="22.5" cy="36.5" r="3" fill="#3B82F6" />
+  <circle cx="41.5" cy="36.5" r="3" fill="#8B5CF6" />
+  <path d="M32 27.5L24 34.5M32 27.5L40 34.5M25.5 36.5H38.5" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" />
+</svg>
